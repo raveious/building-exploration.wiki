@@ -21,7 +21,7 @@ Source: [jackal_move.py](catkin_ws/src/building_mapper/scripts/jackal_move.py)
 Uses scan data from the SICK-LMS200 to detect proximity from/to a wall and decide the next step to be taken. 3 major points are scanned: forward (90), left (170) and right (10). If the robot gets close to walls, the left and right points go below 0.9mtr and it turns the other way. If a wall is encountered dead ahead, it scans left and right and makes a decision to turn based on distance from obstacles.
 
 Resulting Map:
-![Discrete Map](catkin_ws/src/building_mapper/maps/map_akhil.jpg "Resulting Map")
+![Discrete Map](https://github.com/raveious/building-exploration/raw/master/catkin_ws/src/building_mapper/maps/map_akhil.jpg)
 
 > Advantages: fast
 
@@ -35,16 +35,16 @@ Source: [wall_avoid.py](catkin_ws/src/building_mapper/scripts/wall_avoid.py)
 
 Uses quadratic functions to evaluate the importance of a particular range value read from the LIDAR and evaluates every points along the scan to come to a desired action of avoidence. It multiplies each of the range values by speed and turning coefficiencts and sums the results into a resulting turning and speed action.
 
-![speed graph](graphs/speed.jpg)
+![speed graph](https://github.com/raveious/building-exploration/raw/master/graphs/speed.jpg)
 
 When the area in front of the robot is more open, then it will increase its speed and slow down when it is less open for tight maneuvering.
 
-![turning graph](graphs/turning.jpg)
+![turning graph](https://github.com/raveious/building-exploration/raw/master/graphs/turning.jpg)
 
 When the area to the left is more occupied, turn right. When the right side is more occupied, turn left.
 
 Resulting Map:
-![Continuous Map](catkin_ws/src/building_mapper/maps/map_ian.jpg "Resulting Map")
+![Continuous Map](https://github.com/raveious/building-exploration/raw/master/catkin_ws/src/building_mapper/maps/map_ian.jpg)
 
 > Advantages: Smooth turning and speed control
 
