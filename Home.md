@@ -23,11 +23,11 @@ Uses scan data from the SICK-LMS200 to detect proximity from/to a wall and decid
 Resulting Map:
 ![Discrete Map](https://github.com/raveious/building-exploration/raw/master/catkin_ws/src/building_mapper/maps/map_akhil.jpg)
 
-> Advantages: fast
-
-> Disadvantages: crude, follows a zig-zag path, jerks
-
 <a href="https://www.youtube.com/watch?v=SlaGViP3a7M" target="_blank"><img src="https://img.youtube.com/vi/SlaGViP3a7M/mqdefault.jpg" border="1" /></a>
+
+### Known Issues
+- Blind spots which sometimes allow for confusion and/or collision(s)
+- Jerky behavior
 
 ## Continuous Wall Avoidence
 By [Ian Wakely](https://github.com/raveious)
@@ -46,10 +46,10 @@ When the area to the left is more occupied, turn right. When the right side is m
 Resulting Map:
 ![Continuous Map](https://github.com/raveious/building-exploration/raw/master/catkin_ws/src/building_mapper/maps/map_ian.jpg)
 
-> Advantages: Smooth turning and speed control
-
-> Disadvantages: Complex, slow
-
 <a href="https://www.youtube.com/watch?v=ek8rpRBjwkk" target="_blank"><img src="https://img.youtube.com/vi/ek8rpRBjwkk/mqdefault.jpg" border="1" /></a>
 
 <a href="https://www.youtube.com/watch?v=nWGagJHPpIU" target="_blank"><img src="https://img.youtube.com/vi/nWGagJHPpIU/mqdefault.jpg" border="1" /></a>
+
+### Known Issues
+- Unable to get out of perfect corners
+ - Use controller to turn the robot arount
