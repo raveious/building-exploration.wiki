@@ -37,7 +37,8 @@ Source: [wall_avoid.py](catkin_ws/src/building_mapper/scripts/wall_avoid.py)
 Uses quadratic functions to evaluate the importance of a particular range value read from the LIDAR and evaluates every points along the scan to come to a desired action of avoidence. It multiplies each of the range values by speed and turning coefficiencts and sums the results into a resulting turning and speed action.
 
 ### Known Issues
-- Unable to get out of perfect corners
+- Unable to get out of perfect dead ends where the corredor is perfectly square with no door or other items
+ - Adding smaller item into one of the corners, like a trashcan, to make it not as perfectly square
  - Use controller to turn the robot around
 
 ![speed graph](https://github.com/raveious/building-exploration/raw/master/graphs/speed.jpg)
